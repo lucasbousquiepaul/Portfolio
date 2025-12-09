@@ -1,0 +1,18 @@
+*{
+    background-color: rgb(212, 200, 122)
+}
+
+h1 {
+    text-align: center;
+    background-color: rgba(84, 19, 19, 0.86);
+}
+
+div{
+    background-color: rgb(120, 18, 18);
+}
+
+img {
+    border-radius: 5%;
+    border: 7px solid rgb(54, 3, 3);
+}
+
